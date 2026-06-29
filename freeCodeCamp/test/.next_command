@@ -110,3 +110,5 @@ touch index.html
 touch style.css
 ls --color=auto
 touch styles.css
+rm style.css
+ls --color=auto

@@ -181,3 +181,10 @@ rm font
 mv font fonts
 __vsc_prompt_cmd_original
 ls --color=auto
+mv menlo.otf fonts
+cd fonts
+ls --color=auto
+cd ..
+ls --color=auto
+mv lato.ttf fonts
+mv roboto.woff fonts

@@ -196,3 +196,12 @@ mv menlo.otf fonts
 find
 mkdir clent
 mv clent client
+mkdir client/new_folder
+find
+cd client
+ls --color=auto
+mkdir src
+ls --color=auto
+rm new_folder
+cd ..
+mkdir client/src

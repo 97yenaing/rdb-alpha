@@ -188,3 +188,5 @@ cd ..
 ls --color=auto
 mv lato.ttf fonts
 mv roboto.woff fonts
+__vsc_prompt_cmd_original
+find

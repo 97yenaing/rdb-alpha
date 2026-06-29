@@ -140,3 +140,7 @@ rm lato
 ls --color=auto
 touch menlo.font
 ls --color=auto
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+clear
+touch CodeAlly.svg

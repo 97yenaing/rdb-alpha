@@ -327,3 +327,4 @@ rm fonts/roboto.woff
 rmdir fonts
 rm --help
 rm -r fonts
+ls --color=auto

@@ -269,3 +269,8 @@ cd assets
 ls --color=auto
 cd images
 cd ../../..
+find
+mv images client/assets
+mv images client/assets/images
+cd images
+cd images

@@ -212,3 +212,7 @@ __vsc_prompt_cmd_original
 mv index.js client/src
 mv styles.css client/src
 find
+find src
+find styles.css
+clear
+find client

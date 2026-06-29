@@ -117,3 +117,4 @@ touch index.js
 tounch .gitignore
 touch .gitignore
 ls --color=auto
+ls --color=auto --help

@@ -222,3 +222,5 @@ find -N index.html
 find -name index.html
 find -styles.css
 find -name styles.css
+clear
+find -name src

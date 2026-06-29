@@ -332,3 +332,5 @@ touch package.json
 touch server.js
 touch READE.md
 touch README.md
+rm READE.md
+ls --color=auto

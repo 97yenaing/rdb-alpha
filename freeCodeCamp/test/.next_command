@@ -318,3 +318,11 @@ touch client/assets/fonts/lato-bold.ttf
 touch client/assets/fonts/lato-light.ttf
 find client/assets/fonts
 find
+rmdir fonts
+rm fonts
+rm -a fonts
+rm fonts/lato.ttf
+rm fonts/menlo.otf
+rm fonts/roboto.woff
+rmdir fonts
+rm --help

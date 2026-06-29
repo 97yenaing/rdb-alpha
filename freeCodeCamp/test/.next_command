@@ -220,3 +220,5 @@ find --help
 find -n index.html
 find -N index.html
 find -name index.html
+find -styles.css
+find -name styles.css

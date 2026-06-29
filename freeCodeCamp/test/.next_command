@@ -274,3 +274,4 @@ mv images client/assets
 mv images client/assets/images
 cd images
 cd images
+ls --color=auto

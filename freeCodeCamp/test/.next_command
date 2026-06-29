@@ -311,3 +311,5 @@ touch roboto-bold.woff client/assets/fonts
 clear
 touch client/assets/fonts roboto-bold.woff
 touch client/assets/fonts/roboto-bold.woff
+touch client/assets/fonts/roboto-ligh.woff
+touch client/assets/fonts/roboto-light.woff

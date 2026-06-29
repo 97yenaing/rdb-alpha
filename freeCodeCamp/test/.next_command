@@ -179,3 +179,5 @@ clear
 mkdir font
 rm font
 mv font fonts
+__vsc_prompt_cmd_original
+ls --color=auto

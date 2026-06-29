@@ -59,3 +59,12 @@ cd node_modules
 __vsc_prompt_cmd_original
 __vsc_prompt_cmd_original
 ls --color=auto
+list
+ls --color=auto flat
+-l
+-l flat
+-l
+clear
+ls --color=auto node_modules
+ls --color=auto
+ls --color=auto -l node_modules

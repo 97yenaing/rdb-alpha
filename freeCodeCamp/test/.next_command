@@ -231,3 +231,41 @@ cd assets
 mkdir images
 cd images
 touch background.jpg
+cd ../..
+cd ../..
+cd website
+cd website
+ls --color=auto
+cd client
+ls --color=auto
+cd assets
+cd ..
+cd ..
+cd ../../..
+ls --color=auto
+cd workspaces
+ls --color=auto
+cd ..
+cd workspaces
+ls --color=auto
+cd project
+ls --color=auto -a
+cd .codespaces
+ls --color=auto
+cd ..
+cd..
+cd.
+cd ..
+ls --color=auto -a
+cd workspace
+ls --color=auto
+cd project
+ls --color=auto
+cd website
+ls --color=auto
+cd client
+ls --color=auto
+cd assets
+ls --color=auto
+cd images
+cd ../../..

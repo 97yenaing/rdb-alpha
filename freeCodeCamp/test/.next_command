@@ -326,3 +326,4 @@ rm fonts/menlo.otf
 rm fonts/roboto.woff
 rmdir fonts
 rm --help
+rm -r fonts

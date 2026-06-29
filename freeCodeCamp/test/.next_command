@@ -216,3 +216,4 @@ find src
 find styles.css
 clear
 find client
+find --help
